@@ -4,19 +4,25 @@
     <loc>https://blog.medicoai.com.br/</loc>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://blog.medicoai.com.br/sobre.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://blog.medicoai.com.br/politica-editorial.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://blog.medicoai.com.br/artigos/testes-de-memoria-episodica-nao-predizem-capacidade-de-aprendizado-em-pacientes.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://blog.medicoai.com.br/artigos/joelheira-hidroterapia-e-exercicio-superam-alternativas-de-alta-tecnologia-no-co.html</loc>
