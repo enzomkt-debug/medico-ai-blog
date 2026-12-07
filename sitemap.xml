@@ -4,19 +4,25 @@
     <loc>https://blog.medicoai.com.br/</loc>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://blog.medicoai.com.br/sobre.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://blog.medicoai.com.br/politica-editorial.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://blog.medicoai.com.br/artigos/ia-na-medicina-e-o-risco-real-de-medicos-que-nao-sabem-mais-trabalhar-sem-ela.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://blog.medicoai.com.br/artigos/long-covid-em-2025-os-ensaios-clinicos-mostram-beneficios-modestos-e-passageiros.html</loc>
