@@ -4,19 +4,25 @@
     <loc>https://blog.medicoai.com.br/</loc>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://blog.medicoai.com.br/sobre.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://blog.medicoai.com.br/politica-editorial.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://blog.medicoai.com.br/artigos/lenmeldy-custa-us-425-milhoes-por-dose-unica-o-que-a-era-das-terapias-genicas-mi.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://blog.medicoai.com.br/artigos/estudo-sobre-gpt-4-e-desempenho-medico-recebe-correcao-formal-na-nature-medicine.html</loc>
