@@ -4,19 +4,25 @@
     <loc>https://blog.medicoai.com.br/</loc>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://blog.medicoai.com.br/sobre.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://blog.medicoai.com.br/politica-editorial.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://blog.medicoai.com.br/artigos/glemway-aprovado-pelo-fda-o-que-a-combinacao-semaglutida-cagrilintida-significa.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://blog.medicoai.com.br/artigos/o-cuidador-invisivel-por-que-estamos-nos-virando-e-um-dado-clinico-que-ignoramos.html</loc>
