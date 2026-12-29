@@ -4,19 +4,25 @@
     <loc>https://blog.medicoai.com.br/</loc>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://blog.medicoai.com.br/sobre.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://blog.medicoai.com.br/politica-editorial.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://blog.medicoai.com.br/artigos/burnout-medico-e-o-diagnostico-errado-o-que-adoece-o-medico-e-injuria-moral.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://blog.medicoai.com.br/artigos/selenio-ativa-via-imunologica-de-resolucao-da-inflamacao-intestinal-o-que-a-desc.html</loc>
