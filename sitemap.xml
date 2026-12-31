@@ -4,19 +4,25 @@
     <loc>https://blog.medicoai.com.br/</loc>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://blog.medicoai.com.br/sobre.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://blog.medicoai.com.br/politica-editorial.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://blog.medicoai.com.br/artigos/rugonersen-no-sindrome-de-angelman-o-que-a-fase-3-da-oak-hill-bio-precisa-provar.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://blog.medicoai.com.br/artigos/teste-sanguineo-para-alzheimer-corrige-75-dos-erros-diagnosticos-o-que-muda-na-p.html</loc>
